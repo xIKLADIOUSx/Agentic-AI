@@ -1,0 +1,19 @@
+{
+    "python.terminal.useEnvFile": true,
+    "chat.agentSkillsLocations": {
+        ".agents/skills": true,
+        ".github/skills": true,
+        ".claude/skills": true,
+        "~/.agents/skills": true,
+        "~/.copilot/skills": true,
+        "~/.claude/skills": true,
+        "~/.vscode/extensions/synapsevscode.synapse-1.28.0/copilot/skills": true
+    },
+    "python-envs.pythonProjects": [
+        {
+            "path": "Bavly Agents_v2",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
+}
